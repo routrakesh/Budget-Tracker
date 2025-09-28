@@ -1,0 +1,33 @@
+<svg width="45" height="45" viewBox="0 0 47 47" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wingGradientSmall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#A3A2FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4845D2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  
+<g transform="translate(2, 2) scale(0.22)">
+    
+<circle cx="100" cy="110" r="40" fill="#4845D2"/>
+    <circle cx="100" cy="110" r="30" fill="#000000"/>
+    <circle cx="100" cy="110" r="20" fill="#4845D2"/>
+    <circle cx="100" cy="110" r="10" fill="#000000"/>
+    
+<circle cx="100" cy="65" r="25" fill="#4845D2"/>
+    <circle cx="90" cy="60" r="5" fill="#000000"/>
+    <circle cx="110" cy="60" r="5" fill="#000000"/>
+    <path d="M 100 80 Q 95 85, 100 90 Q 105 85, 100 80 Z" fill="#000000"/>
+    
+<ellipse cx="65" cy="80" rx="20" ry="35" transform="rotate(-30 65 80)" fill="url(#wingGradientSmall)" opacity="0.7"/>
+    <ellipse cx="135" cy="80" rx="20" ry="35" transform="rotate(30 135 80)" fill="url(#wingGradientSmall)" opacity="0.7"/>
+    
+<line x1="90" y1="45" x2="80" y2="25" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="80" cy="25" r="4" fill="#000000"/>
+    <line x1="110" y1="45" x2="120" y2="25" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="120" cy="25" r="4" fill="#000000"/>
+    
+<circle cx="100" cy="150" r="25" fill="#A3A2FF"/>
+    <text x="100" y="160" font-family="Arial, sans-serif" font-size="35" font-weight="bold" fill="white" text-anchor="middle">$</text>
+  </g>
+</svg>
