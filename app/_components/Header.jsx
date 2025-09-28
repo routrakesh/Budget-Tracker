@@ -19,14 +19,12 @@ const Header = () => {
       {isSignedIn ? (
         <UserButton/>
       ) : (
-        // <Link href="/sign-in">
         <Button
           className="mr-5 border-indigo-600 bg-indigo-600"
           onClick={() => (window.location.href = "/sign-in")}
         >
           Get Started
         </Button>
-        // </Link>
       )}
     </div>
   );
